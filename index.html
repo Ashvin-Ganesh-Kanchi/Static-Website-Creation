@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kesar &amp; Tandoor — Modern Indian Kitchen &amp; Chai House, Bengaluru</title>
+  <meta name="description" content="Authentic regional Indian dishes, charcoal tandoor classics, slow-cooked biryanis, filter kaapi, and handcrafted mithai in Indiranagar, Bengaluru." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="nav-wrap">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">K&amp;T</span>
+        <span class="logo-name">Kesar &amp; Tandoor</span>
+      </a>
+      <nav class="nav-links" aria-label="Menu sections">
+        <a href="#specials">Signature Dishes</a>
+        <a href="#menu">Full Menu</a>
+        <a href="#story">Our Kitchen</a>
+        <a href="#visit">Timings &amp; Visit</a>
+      </nav>
+      <button id="openBagBtn" class="bag-btn" aria-label="View table order list">
+        <span>Your Table List</span>
+        <strong id="bagCount">0</strong>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">Indiranagar, Bengaluru · Est. 2018 · Pure Static Digital Menu</p>
+      <h1>Royal spices,<br /><em>clay tandoor</em> &amp; kulhad chai.</h1>
+      <p class="hero-copy">
+        From Old Delhi's smoky dal makhani to Malabar parottas, Lucknowi dum biryani, and fresh brass-davara filter kaapi —
+        crafted daily with single-estate Indian spices and A2 desi ghee.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#visit" class="btn btn-outline">Timings &amp; Address</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chef's Signature Specials -->
+  <section id="specials" class="section specials-section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="kicker">Chef's Recommendations</span>
+        <h2>Signature Tandoor &amp; Dum Specials</h2>
+      </div>
+      <div id="specialsGrid" class="specials-grid"></div>
+    </div>
+  </section>
+
+  <!-- Full Interactive Menu -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="kicker">All-India Kitchen</span>
+        <h2>Our Menu</h2>
+        <p class="muted">
+          Filter by course or dietary preference. Look for FSSAI indicators
+          (<span class="fssai fssai-veg inline"></span> Pure Veg · <span class="fssai fssai-nonveg inline"></span> Non-Veg).
+          Tap <strong>+ Add</strong> to prepare your shortlist before ordering.
+        </p>
+      </div>
+
+      <div class="menu-controls">
+        <div class="course-tabs" role="tablist" aria-label="Menu courses">
+          <button class="tab active" data-course="all" role="tab">All Courses</button>
+          <button class="tab" data-course="starters" role="tab">Chaat &amp; Starters</button>
+          <button class="tab" data-course="mains" role="tab">Mains &amp; Curries</button>
+          <button class="tab" data-course="breads" role="tab">Breads &amp; Rice</button>
+          <button class="tab" data-course="drinks" role="tab">Chai &amp; Beverages</button>
+          <button class="tab" data-course="desserts" role="tab">Mithai &amp; Desserts</button>
+        </div>
+
+        <div class="diet-row">
+          <button class="chip" data-diet="veg">Pure Veg</button>
+          <button class="chip" data-diet="jain">Jain Available</button>
+          <button class="chip" data-diet="vegan">Vegan</button>
+          <button class="chip" data-diet="spicy">Spicy</button>
+          <input type="search" id="menuSearch" placeholder="Search biryani, chaat, dosa…" aria-label="Search menu dishes" />
+        </div>
+      </div>
+
+      <div id="menuGrid" class="menu-grid"></div>
+      <div id="menuEmpty" class="empty-msg hidden">No dishes match your current filters. <button id="clearFiltersBtn" class="link-btn">Reset filters</button></div>
+    </div>
+  </section>
+
+  <!-- Our Kitchen Story -->
+  <section id="story" class="section story-section">
+    <div class="container story-grid">
+      <div class="story-art" aria-hidden="true">
+        <div class="art-frame">
+          <span class="art-glyph">ॐ</span>
+          <p>Hand-Ground<br />Masalas &amp; Dum</p>
+        </div>
+      </div>
+      <div class="story-text">
+        <span class="kicker">Our Heritage</span>
+        <h2>Across India's kitchens, served at one table.</h2>
+        <p>
+          Every morning our cooks dry-roast whole Pampore saffron, Malabar black pepper, Guntur chillies, and green cardamom
+          on cast iron, then slow-cook our gravies over glowing charcoal tandoors and sealed clay handis.
+        </p>
+        <div class="story-stats">
+          <div><strong>24 hr</strong><span>Simmered Dal Makhani</span></div>
+          <div><strong>12+</strong><span>Indian Spice Estates</span></div>
+          <div><strong>100%</strong><span>Fresh Stone-Ground</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timings & Location -->
+  <section id="visit" class="section visit-section">
+    <div class="container visit-grid">
+      <div class="visit-card">
+        <span class="kicker">Timings</span>
+        <h3>When to Dine</h3>
+        <ul class="hours-list">
+          <li><span>Mon – Thu</span><strong>12:00 PM – 11:00 PM</strong></li>
+          <li><span>Fri – Sun</span><strong>12:00 PM – 11:30 PM</strong></li>
+          <li><span>Evening Chai &amp; Chaat</span><strong>4:00 PM – 6:30 PM</strong></li>
+          <li><span>Weekend Tiffin Brunch</span><strong>8:30 AM – 11:30 AM</strong></li>
+        </ul>
+      </div>
+      <div class="visit-card">
+        <span class="kicker">Address</span>
+        <h3>Visit Us in Bengaluru</h3>
+        <p>748, 100 Feet Road, HAL 2nd Stage<br />Indiranagar, Bengaluru, Karnataka 560038</p>
+        <p class="contact-line"><strong>Phone:</strong> +91 80 4123 7890<br /><strong>Email:</strong> namaste@kesarandtandoor.in</p>
+        <p class="contact-line" style="margin-top:8px;"><strong>UPI · Cards · Dine-in &amp; Takeaway</strong><br />Valet parking available on 12th Main.</p>
+      </div>
+      <div class="visit-card host-note">
+        <span class="kicker">Static Site Architecture</span>
+        <h3>Fast, Zero-Backend Menu</h3>
+        <p>Built with pure HTML, CSS &amp; vanilla JS — ideal for instant free QR-menu hosting on <strong>Cloudflare Pages</strong>, <strong>GitHub Pages</strong>, or <strong>Netlify</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Kesar &amp; Tandoor, Bengaluru · All prices in ₹ INR · Type 1: Static Website</span>
+      <a href="../index.html">← All 3 Demo Websites</a>
+    </div>
+  </footer>
+
+  <!-- Slide-out Table Shortlist Drawer -->
+  <div id="bagBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="bagDrawer" class="drawer hidden" aria-label="Your table shortlist">
+    <div class="drawer-head">
+      <h3>Your Table List</h3>
+      <button id="closeBagBtn" class="close-x" aria-label="Close">×</button>
+    </div>
+    <p class="drawer-sub">Save dishes to show your steward. Government GST (5%) extra as applicable.</p>
+    <div id="bagItems" class="bag-items"></div>
+    <div class="drawer-foot">
+      <div class="bag-total"><span>Subtotal (excl. GST)</span><strong id="bagTotal">₹0</strong></div>
+      <div class="bag-gst"><span>Est. GST (5%)</span><span id="bagGst">₹0</span></div>
+      <div class="bag-total grand"><span>Estimated Total</span><strong id="bagGrand">₹0</strong></div>
+      <button id="clearBagBtn" class="btn btn-clear">Clear List</button>
+    </div>
+  </aside>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
